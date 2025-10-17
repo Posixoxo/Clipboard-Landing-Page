@@ -1,0 +1,342 @@
+body{
+margin: 0;
+background-color: white;
+justify-content: center;
+align-items: center;
+min-width: 375px;
+max-width: 1440px;
+}
+
+.img-1{
+    width: 110px;
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 100px auto 0 auto;
+}
+
+div h1{
+    text-align: center;
+    font-size: 31px;
+    font-family: "Bai Jamjuree";
+    color: hsl(210, 10%, 33%);
+}
+
+div p{
+    text-align: center;
+    font-size: 18px;
+    font-family: "Bai Jamjuree";
+    color: hsl(201, 11%, 66%);
+}
+
+.butt{
+    display: flex;
+    flex-direction: column;
+    width: 310px;
+    gap: 22px;
+    margin: 50px auto;
+}
+
+.but{
+    border: 1px solid transparent;
+    height: 60px;
+    border-radius: 30px;
+    cursor: pointer;
+    color: white;
+    font-family: "Bai Jamjuree";
+    font-size: 18px;
+}
+
+.img-2 {
+    width: 300px;
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto 80px auto;
+}
+
+.img-3{
+    width: 360px;
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 70px auto 80px auto;
+}
+
+.img-4{
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 100px auto 45px auto;
+} 
+
+.img-5{
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 70px auto 50px auto;
+} 
+
+.img-s{
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto 0 auto;
+}
+
+.container{
+    background-color: hsl(201, 11%, 66%);
+    width: 100%;
+    height: 480px;
+}
+
+footer.container {
+    padding-top: 20px;
+    font-family: "Bai Jamjuree";
+    color: hsl(210, 10%, 33%);
+  }
+  
+
+.img-z{
+    width: 60px;
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 35px auto 50px auto;
+}
+
+.navbar{
+    text-align: center;
+    font-size: 18px; 
+}
+
+.img-t {
+    width: 25px;
+    height: auto;
+    margin: 0;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+  }
+  
+  .img-t:hover {
+    transform: scale(1.1);
+  }
+
+  .mobile-version{
+    display: block;
+  }
+
+  .desktop-version{
+    display: none;
+  }
+
+
+  @media (min-width: 1024px){
+    .mobile-version{
+        display: none;
+      }
+    
+      .desktop-version{
+        display: block;
+      }
+
+.butt{
+    flex-direction: row;
+    width: auto;
+    justify-content: center;
+    gap: 20px;
+}
+
+.but{
+    border: 1px solid transparent;
+    height: 60px;
+    border-radius: 30px;
+    cursor: pointer;
+    color: white;
+    font-family: "Bai Jamjuree";
+    font-size: 18px;
+    padding: 0 30px;
+    white-space: nowrap;
+}
+
+    /* Container for image and text */
+    .content-wrapper {
+      display: flex;
+      flex-direction: row;
+      align-items: flex-start;
+      gap: 60px;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+  
+    .image-wrapper {
+      flex: 2;
+      display: flex;
+      justify-content: flex-end;
+    }
+  
+    .img-2 {
+      width: 800px;
+      max-width: 100%; /* larger image on bigger screens */
+      margin: 0; /* remove mobile margin */
+      padding-right: 80px;
+    }
+  
+    .text-wrapper {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      text-align: left;
+      margin-top: 20px;
+      padding-right: 100px;
+      justify-content: space-evenly;
+    }
+  
+    .text-wrapper h1 {
+      font-size: 20px;
+      text-align: left;
+    }
+  
+    .text-wrapper p {
+      font-size: 10px;
+      line-height: 1.6;
+      text-align: left;
+    }
+  
+    .feature-block {
+        margin: 40px auto 0;
+        padding: 0;
+      }
+      
+      .feature-block h1 {
+        font-size: 20px;
+        margin: 0 0 6px 0; /* reduce space under heading */
+        text-align: left;
+      }
+      
+      .feature-block p {
+        font-size: 12px;
+        margin: 0;
+        line-height: 1.4;
+        text-align: left;
+      }
+
+      .img-3{
+        width: 800px;
+        display: block;
+        max-width: 100%;
+        height: auto;
+        margin: 70px auto 80px auto;
+    }
+
+        .nelt-container {
+          display: flex;
+          justify-content: space-between;
+          gap: 50px;
+          max-width: 1200px;
+          margin: 100px auto 0 auto;
+          padding: 0 20px;
+          flex-wrap: wrap;
+          justify-content: center;
+        }
+      
+        .nelt {
+          flex: 1;
+          text-align: center;
+        }
+      
+        .nelt img {
+            display: block;
+            max-width: 100%;
+            height: auto;
+            margin: 0 auto 60px auto; 
+        }
+      
+        .nelt h1 {
+          font-size: 18px;
+          margin-bottom: 10px;
+        }
+      
+        .nelt p {
+          font-size: 14px;
+          line-height: 1.6;
+        }
+
+        .img-s{
+            display: block;
+            width: 130px;
+            max-width: 100%;
+            height: auto;
+            margin: 20px auto 0 auto;
+        }
+
+            .container {
+              height: 120px; /* reduced height for better centering */
+              padding: 0;
+              display: flex;
+              align-items: center;
+            }
+          
+            .footer-wrapper {
+              display: flex;
+              justify-content: space-between;
+              align-items: center;
+              width: 100%;
+              max-width: 1200px;
+              margin: 0 auto;
+              padding: 0 40px;
+            }
+          
+            .footer-logo {
+              flex: 1;
+              display: flex;
+              justify-content: flex-start;
+              align-items: center;
+            }
+          
+            .img-z {
+              margin: 0 auto 5px auto;
+              width: 50px;
+            }
+          
+            .footer-nav {
+              flex: 2;
+              display: flex;
+              justify-content: center;
+              gap: 80px; /* space between nav columns */
+            }
+          
+            .nav-column {
+              display: flex;
+              flex-direction: column;
+              gap: 15px;
+              align-items: flex-start;
+            }
+          
+            .navbar {
+              text-align: left;
+              font-size: 16px;
+              cursor: pointer;
+            }
+          
+            .footer-socials {
+              flex: 1;
+              display: flex;
+              justify-content: flex-end;
+              gap: 25px;
+              align-items: center;
+            }
+          
+            .img-t {
+              width: 25px;
+              transition: transform 0.2s ease;
+            }
+          
+            .img-t:hover {
+              transform: scale(1.1);
+            }
+
+
+}
